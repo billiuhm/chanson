@@ -12,7 +12,8 @@
 #include "windows.h"
 #include "mmsystem.h"
 // #pragma comment(lib, "winmm.lib")
-// USE -lwinmm IN COMPILE COMMAND
+// USE -lwinmm IN COMPILE COMMAND IF g++
+// USE PRAGMA COMMENT IF cl
 #undef max
 #undef min
 
